@@ -48,14 +48,14 @@ export default function FaqSection() {
       <div className="max-w-4xl mx-auto px-6 sm:px-8">
         
         <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
-          <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-xs font-sans">
+          <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">
             Curated Answers
           </div>
-          <h2 className="serif-heading text-4xl sm:text-5xl text-stone-900">
+          <h2 className="serif-heading text-5xl sm:text-6xl text-stone-900">
             Frequently Asked <span className="serif-italic text-gold-500">Questions</span>
           </h2>
           <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
-          <p className="text-stone-500 font-sans text-sm sm:text-base leading-relaxed">
+          <p className="text-stone-500 font-sans text-base sm:text-lg leading-relaxed">
             Essential dining, location, and service inquiries answered for our esteemed guests.
           </p>
         </div>
@@ -73,10 +73,10 @@ export default function FaqSection() {
                   className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 hover:bg-gold-50/20 transition-colors duration-300 focus:outline-none cursor-pointer"
                 >
                   <div className="space-y-1">
-                    <span className="text-[9px] uppercase tracking-wider text-gold-600 font-extrabold block">
+                    <span className="text-[11px] uppercase tracking-wider text-gold-600 font-extrabold block">
                       {faq.category}
                     </span>
-                    <span className="text-sm sm:text-base font-bold text-stone-900 leading-snug">
+                    <span className="text-base sm:text-lg font-bold text-stone-900 leading-snug">
                       {faq.question}
                     </span>
                   </div>
@@ -90,10 +90,10 @@ export default function FaqSection() {
                     isOpen ? 'max-h-64 opacity-100 border-t border-stone-200/40' : 'max-h-0 opacity-0'
                   }`}
                 >
-                  <div className="px-6 py-5 text-xs sm:text-sm text-stone-600 leading-relaxed space-y-3">
+                  <div className="px-6 py-5 text-sm sm:text-base text-stone-600 leading-relaxed space-y-3">
                     <p>{faq.answer}</p>
                     {idx === 2 && (
-                      <div className="flex items-center gap-1.5 text-gold-700 font-semibold text-xs pt-1">
+                      <div className="flex items-center gap-1.5 text-gold-700 font-semibold text-sm pt-1">
                         <HelpCircle className="w-4 h-4" />
                         <span>Guests frequently compliment our homemade pasta and fresh seafood.</span>
                       </div>
@@ -109,15 +109,15 @@ export default function FaqSection() {
           <div className="absolute inset-0 z-0 opacity-10 bg-[radial-gradient(#C5A880_1px,transparent_1px)] [background-size:16px_16px]"></div>
           
           <div className="space-y-2 relative z-10 text-center md:text-left max-w-lg">
-            <h3 className="serif-heading text-xl sm:text-2xl font-bold text-gold-400">Have an Unanswered Question?</h3>
-            <p className="text-stone-300 text-xs sm:text-sm leading-relaxed">
+            <h3 className="serif-heading text-2xl sm:text-3xl font-bold text-gold-400">Have an Unanswered Question?</h3>
+            <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
               Our front desk is active daily to answer booking queries, dietary accommodations, or custom event plans.
             </p>
           </div>
 
           <a
             href="tel:+38269241144"
-            className="relative z-10 flex-shrink-0 flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-white px-6 py-3 rounded-sm text-xs font-bold tracking-widest uppercase transition-all duration-300 cursor-pointer"
+            className="relative z-10 flex-shrink-0 flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-white px-6 py-3 rounded-sm text-sm font-bold tracking-widest uppercase transition-all duration-300 cursor-pointer"
           >
             Call +382 69 241 144
             <ArrowRight className="w-4 h-4" />

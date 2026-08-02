@@ -35,10 +35,10 @@ export default function Navbar() {
     }`}>
       <div className="max-w-7xl mx-auto px-6 sm:px-8 flex items-center justify-between">
         <Link to="/" className="group text-left flex flex-col">
-          <span className="serif-heading text-lg sm:text-2xl font-semibold tracking-wide text-stone-900 group-hover:text-gold-500 transition-colors duration-300">
+          <span className="serif-heading text-xl sm:text-3xl font-semibold tracking-wide text-stone-900 group-hover:text-gold-500 transition-colors duration-300">
             PLAZA PORTO MILENA
           </span>
-          <span className="text-[9px] uppercase tracking-[0.25em] text-gold-500 font-medium font-sans">
+          <span className="text-[11px] uppercase tracking-[0.25em] text-gold-500 font-medium font-sans">
             Fine Dining & Steakhouse &bull; Ulcinj
           </span>
         </Link>
@@ -50,7 +50,7 @@ export default function Navbar() {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium tracking-wide transition-colors duration-300 gold-link-hover ${
+                className={`text-base font-medium tracking-wide transition-colors duration-300 gold-link-hover ${
                   isActive ? 'text-gold-600' : 'text-stone-700 hover:text-gold-500'
                 }`}
               >
@@ -61,11 +61,11 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center space-x-6">
-          <a href="tel:+38269241144" className="flex items-center text-stone-700 hover:text-gold-500 text-sm font-medium transition-colors duration-300 gap-2">
+          <a href="tel:+38269241144" className="flex items-center text-stone-700 hover:text-gold-500 text-base font-medium transition-colors duration-300 gap-2">
             <Phone className="w-4 h-4 text-gold-500" />
             <span className="tracking-wide">+382 69 241 144</span>
           </a>
-          <button onClick={openBooking} className="flex items-center gap-2 bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-[0.15em] uppercase transition-all duration-500 hover:shadow-[0_8px_24px_rgba(197,168,128,0.25)] cursor-pointer">
+          <button onClick={openBooking} className="flex items-center gap-2 bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white px-6 py-2.5 rounded-sm text-sm font-semibold tracking-[0.15em] uppercase transition-all duration-500 hover:shadow-[0_8px_24px_rgba(197,168,128,0.25)] cursor-pointer">
             <Calendar className="w-3.5 h-3.5" />
             Book Now
           </button>
@@ -89,7 +89,7 @@ export default function Navbar() {
             <Link
               key={link.path}
               to={link.path}
-              className={`text-base font-medium tracking-wide text-left py-2 border-b border-stone-100 ${
+              className={`text-lg font-medium tracking-wide text-left py-2 border-b border-stone-100 ${
                 location.pathname === link.path ? 'text-gold-600' : 'text-stone-800 hover:text-gold-500'
               }`}
             >
@@ -97,11 +97,11 @@ export default function Navbar() {
             </Link>
           ))}
           <div className="pt-4 flex flex-col space-y-4">
-            <a href="tel:+38269241144" className="flex items-center text-stone-800 hover:text-gold-500 font-medium text-sm py-2 gap-3">
+            <a href="tel:+38269241144" className="flex items-center text-stone-800 hover:text-gold-500 font-medium text-base py-2 gap-3">
               <Phone className="w-4.5 h-4.5 text-gold-500" />
               <span>Call Us: +382 69 241 144</span>
             </a>
-            <button onClick={openBooking} className="w-full flex items-center justify-center gap-2 bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white py-3.5 rounded-sm text-sm font-bold tracking-widest uppercase transition-all duration-500 cursor-pointer">
+            <button onClick={openBooking} className="w-full flex items-center justify-center gap-2 bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white py-3.5 rounded-sm text-base font-bold tracking-widest uppercase transition-all duration-500 cursor-pointer">
               <Calendar className="w-4 h-4" />
               Book a Table
             </button>

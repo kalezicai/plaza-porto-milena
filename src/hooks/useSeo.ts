@@ -73,7 +73,7 @@ export const siteUrl = 'https://portomilena.me';
 export const defaultSeo: SeoProps = {
   title: 'Plaza Porto Milena | Premium Fine Dining & Pasta | Ulcinj, Montenegro',
   description: 'Experience the pinnacle of Mediterranean fine dining at Plaza Porto Milena in Ulcinj. Hand-crafted pasta, fresh Adriatic seafood, wood-fired pizzas, and a breathtaking terrace near Velika Plaza. Book your table today.',
-  keywords: 'best restaurants in Ulcinj, Porto Milena restaurant, fine dining Montenegro, pasta Ulcinj, seafood restaurant Velika Plaza, pizza Ulcinj, private dining Ulcinj, restaurants near Long Beach Ulcinj, Mediterranean restaurant Montenegro, risotto Ulcinj, romantic dinner Ulcinj, outdoor dining Ulcinj terrace',
+  keywords: 'best restaurants in Ulcinj, Porto Milena restaurant, fine dining Montenegro, seafood restaurant Velika Plaza, steakhouse Ulcinj, private dining Ulcinj, restaurants near Long Beach Ulcinj, Mediterranean restaurant Montenegro, romantic dinner Ulcinj, outdoor dining terrace Ulcinj, best rump steak Montenegro, hand-crafted pasta Ulcinj, wood-fired pizza Ulcinj, wine pairing Montenegro, vegan options restaurant Ulcinj, gluten-free dining Montenegro, sunset dinner Adriatic, corporate dinner venue Ulcinj, birthday restaurant Montenegro, Adriatic seafood fresh catch, Porto Milena channel dining, Ulcinj Old Town restaurant, best steak dinner Montenegro, fine dining near me Montenegro, restaurant with parking Ulcinj',
   canonical: siteUrl,
 };
 
@@ -91,7 +91,7 @@ export function restaurantSchema() {
     url: 'https://portomilena.me/',
     telephone: '+38269241144',
     priceRange: '€€€',
-    servesCuisine: ['Mediterranean', 'Italian', 'Seafood', 'European', 'Montenegrin'],
+    servesCuisine: ['Mediterranean', 'Italian', 'Seafood', 'European', 'Montenegrin', 'Steakhouse'],
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Velika Plaza R-17',
@@ -113,10 +113,39 @@ export function restaurantSchema() {
       bestRating: '5',
     },
     hasMenu: 'https://portomilena.me/menu',
+    menu: 'https://portomilena.me/menu',
     acceptsReservations: 'Yes',
     amenityFeature: [
       'Private dining room', 'Vegan options', 'Free Wi-Fi',
       'Outdoor patio', 'Free Parking', 'Live music',
     ],
+  });
+}
+
+export function breadcrumbSchema(items: { name: string; url: string }[]) {
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  });
+}
+
+export function faqSchema(faqs: { question: string; answer: string }[]) {
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(faq => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
   });
 }

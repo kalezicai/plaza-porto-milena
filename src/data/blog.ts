@@ -132,5 +132,62 @@ export const blogPosts: BlogPost[] = [
       'Throughout the summer season, the Velika Plaza area comes alive with beach bars, water sports rentals, and evening entertainment. Many visitors choose to stay in the Porto Milena complex, which offers convenient access to both the beach and our restaurant.',
       'Planning your visit to Ulcinj? We recommend reserving your table at Plaza Porto Milena in advance, especially during July and August when the area is busiest. Call +382 69 241 144 or book online. Whether you are visiting for the beach, the culture, or the cuisine, Velika Plaza and Plaza Porto Milena offer an unforgettable Montenegrin experience.'
     ]
+  },
+  {
+    slug: 'romantic-dinner-ulcinj-date-night',
+    title: 'Romantic Dinner in Ulcinj: The Perfect Date Night at Porto Milena',
+    description: 'Plan the perfect romantic dinner in Ulcinj at Plaza Porto Milena. Candlelit terrace dining, champagne packages, and sunset views over the Adriatic for couples.',
+    keywords: 'romantic dinner Ulcinj, date night Montenegro, couples dinner Velika Plaza, anniversary restaurant Ulcinj, sunset dinner Adriatic, romantic proposal restaurant Montenegro',
+    image: '/gallery/portomilena.restaurant_1722436397_3424367158169501963_3740342874.jpg',
+    author: 'Plaza Porto Milena',
+    date: 'July 5, 2026',
+    readTime: '5 min read',
+    category: 'Experiences',
+    content: [
+      'Few things in life compare to sharing a beautifully prepared meal with someone you love, and at Plaza Porto Milena, we have crafted the ultimate romantic dining experience in Ulcinj. From the moment you step onto our candlelit terrace overlooking the Porto Milena channel, every detail is designed to create an atmosphere of intimacy and elegance.',
+      'Our Grand Terrace transforms as the sun sets over the Adriatic. Dozens of candles cast a warm, golden glow across linen-draped tables, while the soft sound of the channel waters provides a natural soundtrack. The terrace faces west, offering couples a front-row seat to some of the most spectacular sunsets on the Montenegrin coast. We recommend arriving 30 minutes before sunset to witness the sky shift from amber to deep violet as the Adriatic reflects every shade.',
+      'For milestone celebrations, our proposal and anniversary packages elevate the evening to something truly extraordinary. Our Romance Package includes a welcome toast of Dom Perignon, a curated four-course tasting menu, a personalized floral arrangement, and a keepsake photograph taken by our in-house team. Many guests have chosen our Private Dining Salon for their proposals, where our staff coordinates every invisible detail from hidden champagne corks to a custom dessert message.',
+      'The menu for date night is designed to be shared. Our Seafood Imperial Platter for Two is a showpiece of grilled octopus, Adriatic prawns, and sea bass, perfect for couples who want to explore the coast together. For those who prefer an intimate main course, our 28-day dry-aged rump steak for two is presented on a heated stone with truffle butter and roasted heirloom tomatoes. Our sommelier pairs each course with wines selected to enhance the romance of the evening, from sparkling Crnjak to full-bodied Vranac.',
+      'Beyond the food and ambiance, it is our attentive yet unobtrusive service that makes Porto Milena the top choice for romantic dinners in Ulcinj. Our team understands that a date night is about connection, not interruption. We strike the perfect balance between gracious hospitality and quiet presence, ensuring your evening unfolds exactly as you envision it.',
+      'Whether you are planning a first date, a milestone anniversary, or a surprise proposal along the Adriatic, Plaza Porto Milena is where unforgettable romantic moments are made. Reserve your table online or call +382 69 241 144 to begin planning your perfect evening.'
+    ]
+  },
+  {
+    slug: 'montenegrin-wine-food-pairing-guide',
+    title: 'Montenegrin Wine and Food Pairing: A Sommelier\'s Guide',
+    description: 'Discover the art of Montenegrin wine and food pairing with our sommelier\'s guide. Learn how Vranac, Krstac, and Crnjak wines complement steak, seafood, and Mediterranean cuisine.',
+    keywords: 'Montenegrin wine pairing, Vranac wine food, Krstac wine pairing, wine tasting Ulcinj, sommelier Montenegro, best wine restaurant Ulcinj, Montenegro wine regions',
+    image: '/gallery/portomilena.restaurant_1717236720_3380749100981359687_3740342874.jpg',
+    author: 'Head Sommelier, Plaza Porto Milena',
+    date: 'June 28, 2026',
+    readTime: '6 min read',
+    category: 'Wine & Spirits',
+    content: [
+      'Montenegro is one of the Mediterranean\'s best-kept wine secrets. With a winemaking tradition that stretches back over two millennia, this small coastal nation produces wines of remarkable character and diversity. At Plaza Porto Milena, our sommelier team has curated a wine program that celebrates the depth of Montenegrin viticulture, and today we share our guide to pairing these extraordinary wines with food.',
+      'The crown jewel of Montenegrin wine is Vranac, a bold red grape native to the Balkans. Vranac produces deeply colored, full-bodied wines with notes of dark cherry, blackberry, and subtle spice. Our sommelier recommends Vranac Pro Corde, a premium expression from the Crmnica region near Lake Skadar, as the ideal companion for our 28-day dry-aged rump steak. The wine\'s firm tannins cut through the richness of the beef, while its dark fruit notes complement the olive-wood charcoal char. For a truly local experience, try our Vranac Reserve alongside the Tomahawk for two.',
+      'For seafood lovers, Krstac is Montenegro\'s signature white grape and a revelation for those who have never tasted it. Grown primarily in the Crmnica and Podgorica regions, Krstac produces wines with crisp acidity, green apple freshness, and delicate peach undertones. At Porto Milena, we pair Krstac Premium with our Adriatic Sea Bass in Salt Crust. The wine\'s bright acidity mirrors the brininess of the sea salt, while its fruit notes enhance the delicate flavors of the fish. Our Cuttlefish Black Risotto also pairs beautifully with Krstac, where the wine\'s minerality bridges the dish\'s umami depth.',
+      'Crnjak, a lesser-known but equally compelling red grape, offers a middle ground between the power of Vranac and the elegance of international varieties. With medium tannins and notes of plum, tobacco, and Mediterranean herbs, Crnjak is an exceptional match for our charred octopus and grilled lamb dishes. We often recommend Crnjak to guests who enjoy Pinot Noir but want to explore something uniquely Montenegrin.',
+      'Our wine program extends beyond Montenegro to include carefully selected international labels, from Dom Perignon champagne to Italian Barolo and French Bordeaux. Our sommelier is always available to guide you through the list, whether you prefer a single glass or wish to explore a full wine flight paired with a multi-course tasting menu. Wine flights are available at three, five, and seven glasses, each designed to journey through different grape varieties and regions.',
+      'At Plaza Porto Milena, wine is not an afterthought but an integral part of the dining experience. Our sommelier team conducts regular tastings, trains with visiting winemakers, and maintains relationships with Montenegro\'s finest producers to ensure our guests always have access to the best the country has to offer. Whether you are a seasoned oenophile or curious beginner, we invite you to discover the wines of Montenegro at Ulcinj\'s premier wine restaurant.'
+    ]
+  },
+  {
+    slug: 'ulcinj-old-town-velika-plaza-food-walking-guide',
+    title: 'Ulcinj Old Town to Velika Plaza: A Food Lover\'s Walking Guide',
+    description: 'Walk from Ulcinj Old Town to Velika Plaza and discover the best food along the way. A complete food lover\'s guide to Ulcinj\'s dining zones, from traditional konobas to fine dining.',
+    keywords: 'Ulcinj Old Town restaurants, food walk Ulcinj, where to eat Ulcinj, Ulcinj food guide, traditional Montenegrin food, Konoba Ulcinj, best meals Ulcinj',
+    image: '/gallery/portomilena.restaurant_1714291192_3356040224860209960_3740342874.jpg',
+    author: 'Plaza Porto Milena',
+    date: 'June 20, 2026',
+    readTime: '6 min read',
+    category: 'Travel Guides',
+    content: [
+      'Ulcinj is a town best explored on foot, and one of the most rewarding walks you can take is the route from the ancient Old Town perched on its dramatic cliff down to the golden sands of Velika Plaza. This approximately two-kilometer journey takes you through three distinct dining zones, each with its own character, flavors, and culinary identity. Here is our food lover\'s walking guide to Ulcinj.',
+      'Begin at Ulcinj Old Town, where narrow cobblestone streets wind between centuries-old stone walls and Ottoman-era buildings. The dining here is intimate and traditional. Seek out the small family-run konobas tucked into the backstreets, where the menu changes with the day\'s market finds. Try Njegusi prosciutto with local sheep cheese, a plate of grilled fresh fish caught that morning, or a simple but perfect buzara of mussels in white wine and garlic. The Old Town is where Ulcinj\'s culinary heritage lives, and a leisurely lunch here sets the tone for the walk ahead.',
+      'As you descend from the Old Town toward the coast, you enter the transitional zone around the harbor and the beginning of the Porto Milena channel. This area blends local taverns with seafood-focused restaurants that draw from the morning catch. Look for simple grills serving whole sea bream and squid, often at very reasonable prices. This is also a good spot for a mid-walk refreshment, a cold Montenegrin beer, or a glass of Krstac white wine at a waterfront table.',
+      'Continuing south along the main road, you reach the Velika Plaza dining zone, where the restaurants grow more upscale and the views more expansive. This is the heart of Ulcinj\'s modern culinary scene, and it is here that Plaza Porto Milena stands as the premier destination. Our Grand Terrace overlooks the historic Porto Milena channel, offering panoramic views of the coastline. The menu here is a celebration of everything Ulcinj has to offer: 28-day dry-aged steaks grilled over olive-wood charcoal, fresh Adriatic seafood platters, and refined Mediterranean dishes that blend tradition with innovation.',
+      'We recommend timing your walk to arrive at Plaza Porto Milena for a late lunch or early dinner. The late afternoon light over the channel is stunning, and the transition from day to evening brings a magical atmosphere to the terrace. Begin with our Seafood Imperial Platter to share, followed by the signature rump steak or the Adriatic sea bass, and finish with our homemade desserts. Our sommelier will guide you through a wine pairing that bridges the flavors of each course.',
+      'The walk from Old Town to Velika Plaza is more than a journey between two points. It is a tasting tour of Ulcinj itself, from the ancient flavors of the hilltop to the sophisticated dining of the coast. Whether you follow our guide precisely or wander and discover your own stops along the way, this walk captures the essence of what makes Ulcinj one of Montenegro\'s most exciting food destinations. End your journey at Plaza Porto Milena, where the story of Ulcinj\'s cuisine comes together in one unforgettable meal.'
+    ]
   }
 ];
