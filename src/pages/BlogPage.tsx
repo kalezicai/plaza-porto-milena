@@ -26,7 +26,7 @@ export default function BlogPage() {
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">
               Journal
             </div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">
               Stories & <span className="serif-italic text-gold-500">Guides</span>
             </h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>

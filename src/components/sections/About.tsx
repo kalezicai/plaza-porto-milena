@@ -104,7 +104,7 @@ export default function About() {
                 <div className="absolute -bottom-6 -left-6 bg-[#FCFBF9] p-6 rounded-sm shadow-xl border border-stone-200/60 z-20 max-w-[240px] hidden sm:block">
                   <p className="serif-heading text-4xl font-semibold text-gold-500 leading-none">4.6★</p>
                   <p className="font-sans font-bold text-stone-900 text-sm tracking-wider uppercase mt-2">Rated Excellence</p>
-                  <p className="font-sans text-[12px] text-stone-500 mt-1 leading-relaxed">
+                  <p className="font-sans text-[10px] text-stone-500 mt-1 leading-relaxed">
                     Highly rated by gastronomy enthusiasts for unmatched ambiance and Mediterranean cuisine.
                   </p>
                 </div>

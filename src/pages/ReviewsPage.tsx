@@ -61,7 +61,7 @@ export default function ReviewsPage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Client Testimonials</div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">What Our <span className="serif-italic text-gold-500">Guests Say</span></h1>
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">What Our <span className="serif-italic text-gold-500">Guests Say</span></h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">Verified Google reviews from guests who have dined at Plaza Porto Milena.</p>
           </div>
@@ -156,7 +156,7 @@ export default function ReviewsPage() {
           ) : (
             <div className="bg-[#F5F3EF] rounded-lg p-12 text-center max-w-md mx-auto border border-stone-200/50 space-y-4">
               <MessageSquare className="w-12 h-12 text-gold-500 mx-auto" />
-              <h3 className="serif-heading text-2xl text-stone-900 font-semibold">No Matching Reviews</h3>
+              <h3 className="serif-heading text-xl text-stone-900 font-semibold">No Matching Reviews</h3>
               <p className="text-stone-500 font-sans text-base">Try another keyword like "steak", "terrace" or "parking".</p>
               <button onClick={() => { setSearchQuery(''); setSelectedCategory('all'); setSelectedRating('all'); }} className="bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white px-6 py-2 rounded-sm text-sm font-bold tracking-widest uppercase transition-all duration-300 cursor-pointer">Reset Filters</button>
             </div>
@@ -171,12 +171,12 @@ export default function ReviewsPage() {
             {formSuccess ? (
               <div className="text-center py-8 space-y-4 font-sans">
                 <div className="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto"><CheckCircle className="w-8 h-8 animate-bounce" /></div>
-                <h3 className="serif-heading text-3xl font-bold text-stone-900">Review Submitted</h3>
-                <p className="text-stone-500 text-base">Thank you! Your feedback helps us maintain our premium standing.</p>
+                <h3 className="serif-heading text-2xl font-bold text-stone-900">Review Submitted</h3>
+                <p className="text-stone-500 text-sm">Thank you! Your feedback helps us maintain our premium standing.</p>
               </div>
             ) : (
               <form onSubmit={handleFormSubmit} className="space-y-5 font-sans">
-                <h3 className="serif-heading text-3xl font-bold text-stone-900 flex items-center gap-2"><Sparkles className="w-5 h-5 text-gold-500 fill-gold-500" /> Write a Review</h3>
+                <h3 className="serif-heading text-2xl font-bold text-stone-900 flex items-center gap-2"><Sparkles className="w-5 h-5 text-gold-500 fill-gold-500" /> Write a Review</h3>
                 <div className="space-y-1"><label className="text-[12px] font-bold text-stone-700 uppercase tracking-wider">Your Name</label><input type="text" required value={newAuthor} onChange={(e) => setNewAuthor(e.target.value)} placeholder="e.g. Elena Petrovi\u0107" className="w-full bg-[#F5F3EF] border border-stone-200 rounded-sm px-4 py-2.5 text-base focus:outline-none focus:border-gold-500" /></div>
                 <div className="space-y-1.5">
                   <label className="text-[12px] font-bold text-stone-700 uppercase tracking-wider block">Rating</label>

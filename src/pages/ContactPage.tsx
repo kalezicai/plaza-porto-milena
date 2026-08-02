@@ -30,7 +30,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Get in Touch</div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">Contact <span className="serif-italic text-gold-500">Us</span></h1>
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">Contact <span className="serif-italic text-gold-500">Us</span></h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">We would love to hear from you. Reach out for reservations, private events, or any inquiries.</p>
           </div>

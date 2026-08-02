@@ -51,7 +51,7 @@ export default function FaqSection() {
           <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">
             Curated Answers
           </div>
-          <h2 className="serif-heading text-5xl sm:text-6xl text-stone-900">
+          <h2 className="serif-heading text-4xl sm:text-6xl text-stone-900">
             Frequently Asked <span className="serif-italic text-gold-500">Questions</span>
           </h2>
           <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
@@ -73,7 +73,7 @@ export default function FaqSection() {
                   className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 hover:bg-gold-50/20 transition-colors duration-300 focus:outline-none cursor-pointer"
                 >
                   <div className="space-y-1">
-                    <span className="text-[11px] uppercase tracking-wider text-gold-600 font-extrabold block">
+                    <span className="text-[9px] uppercase tracking-wider text-gold-600 font-extrabold block">
                       {faq.category}
                     </span>
                     <span className="text-base sm:text-lg font-bold text-stone-900 leading-snug">
@@ -109,7 +109,7 @@ export default function FaqSection() {
           <div className="absolute inset-0 z-0 opacity-10 bg-[radial-gradient(#C5A880_1px,transparent_1px)] [background-size:16px_16px]"></div>
           
           <div className="space-y-2 relative z-10 text-center md:text-left max-w-lg">
-            <h3 className="serif-heading text-2xl sm:text-3xl font-bold text-gold-400">Have an Unanswered Question?</h3>
+            <h3 className="serif-heading text-xl sm:text-3xl font-bold text-gold-400">Have an Unanswered Question?</h3>
             <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
               Our front desk is active daily to answer booking queries, dietary accommodations, or custom event plans.
             </p>

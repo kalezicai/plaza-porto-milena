@@ -54,7 +54,7 @@ export default function MenuPage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Gastronomic Masterpieces</div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">Explore Our <span className="serif-italic text-gold-500">Fine Menu</span></h1>
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">Explore Our <span className="serif-italic text-gold-500">Fine Menu</span></h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">Every dish at Plaza Porto Milena is meticulously assembled by our culinary experts, blending regional Montenegrin techniques with premium international ingredients.</p>
           </div>
@@ -81,7 +81,7 @@ export default function MenuPage() {
           <div className="flex justify-start md:justify-center overflow-x-auto pb-4 border-b border-stone-200/60 gap-8 md:gap-12 scrollbar-none mb-12">
             {menuCategories.map(cat => (
               <button key={cat.id} onClick={() => setActiveCategory(cat.id)} className="flex-shrink-0 text-left relative py-3 group cursor-pointer">
-                <div className={`serif-heading text-xl sm:text-2xl transition-colors duration-300 ${activeCategory === cat.id ? 'text-stone-950 font-semibold' : 'text-stone-400 group-hover:text-stone-700'}`}>{cat.title}</div>
+                <div className={`serif-heading text-lg sm:text-xl transition-colors duration-300 ${activeCategory === cat.id ? 'text-stone-950 font-semibold' : 'text-stone-400 group-hover:text-stone-700'}`}>{cat.title}</div>
                 <div className={`text-[12px] uppercase tracking-widest font-sans mt-1 transition-colors duration-300 ${activeCategory === cat.id ? 'text-gold-500 font-bold' : 'text-stone-400 group-hover:text-stone-600'}`}>{cat.subtitle.split(',')[0]}</div>
                 {activeCategory === cat.id && <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gold-500"></div>}
               </button>
@@ -106,7 +106,7 @@ export default function MenuPage() {
                   <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                     <div className="space-y-2">
                       <div className="flex justify-between items-start gap-4">
-                        <h3 className="serif-heading text-xl sm:text-2xl font-bold text-stone-900 group-hover:text-gold-600 transition-colors">{item.name}</h3>
+                        <h3 className="serif-heading text-lg sm:text-xl font-bold text-stone-900 group-hover:text-gold-600 transition-colors">{item.name}</h3>
                         <span className="serif-heading text-xl font-semibold text-gold-600 whitespace-nowrap">&euro;{item.price}</span>
                       </div>
                       <p className="text-stone-500 font-sans text-base leading-relaxed line-clamp-3">{item.description}</p>
@@ -122,7 +122,7 @@ export default function MenuPage() {
           ) : (
             <div className="bg-[#F5F3EF] rounded-lg p-12 text-center max-w-md mx-auto border border-stone-200/50 space-y-4">
               <AlertCircle className="w-12 h-12 text-gold-500 mx-auto" />
-              <h3 className="serif-heading text-2xl text-stone-900 font-semibold">No Dishes Found</h3>
+              <h3 className="serif-heading text-xl text-stone-900 font-semibold">No Dishes Found</h3>
               <p className="text-stone-500 font-sans text-base leading-relaxed">Try a different keyword or dietary filter.</p>
               <button onClick={() => { setSearchQuery(''); setSelectedDiet('all'); }} className="bg-stone-900 hover:bg-gold-500 text-white px-6 py-2.5 rounded-sm text-sm font-bold tracking-widest uppercase transition-all duration-300 cursor-pointer">Reset Filters</button>
             </div>
@@ -130,7 +130,7 @@ export default function MenuPage() {
 
           <div className="mt-16 bg-[#F5F3EF] rounded-lg p-6 border border-stone-200/40 text-center max-w-4xl mx-auto">
             <p className="font-sans text-sm text-stone-500 leading-relaxed">
-              <strong className="text-stone-800 uppercase tracking-wider text-[12px]">Dietary &amp; Allergen Notice:</strong> Plaza Porto Milena is highly committed to guest safety. If you have severe allergies, please notify your server upon arrival or specify it in your online reservation.
+              <strong className="text-stone-800 uppercase tracking-wider text-[10px]">Dietary &amp; Allergen Notice:</strong> Plaza Porto Milena is highly committed to guest safety. If you have severe allergies, please notify your server upon arrival or specify it in your online reservation.
             </p>
           </div>
         </div>
@@ -148,7 +148,7 @@ export default function MenuPage() {
                   <div className="flex gap-2 mb-2">
                     {selectedDish.tags.map(tag => <span key={tag} className="bg-gold-500/90 text-white text-[10px] uppercase font-bold tracking-widest px-2 py-0.5 rounded-sm">{tag.replace('-', ' ')}</span>)}
                   </div>
-                  <h3 className="serif-heading text-3xl sm:text-4xl font-bold">{selectedDish.name}</h3>
+                   <h3 className="serif-heading text-2xl sm:text-3xl font-bold">{selectedDish.name}</h3>
                 </div>
               </div>
               <div className="p-6 sm:p-8 space-y-6 font-sans">
@@ -157,7 +157,7 @@ export default function MenuPage() {
                   <p className="text-stone-600 text-base sm:text-lg leading-relaxed">{selectedDish.description}</p>
                 </div>
                 <div className="grid grid-cols-2 gap-4 py-4 border-y border-stone-200/60">
-                  <div><span className="text-stone-400 text-[12px] font-bold uppercase tracking-widest block">Price</span><span className="serif-heading text-3xl font-bold text-gold-600">&euro;{selectedDish.price}</span></div>
+                   <div><span className="text-stone-400 text-[10px] font-bold uppercase tracking-widest block">Price</span><span className="serif-heading text-2xl font-bold text-gold-600">&euro;{selectedDish.price}</span></div>
                   <div><span className="text-stone-400 text-[12px] font-bold uppercase tracking-widest block">Highlight</span><span className="text-stone-800 text-base font-bold mt-1 block">{selectedDish.tags.includes('signature') ? 'Voted Guest Favorite' : 'Premium Seasonal Sourcing'}</span></div>
                 </div>
                 <div className="bg-gold-50 border border-gold-200/50 p-4 rounded-sm space-y-2">

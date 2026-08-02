@@ -55,7 +55,7 @@ export default function BookingModal() {
           {!confirmed ? (
             <>
               <div className="text-center space-y-2 mb-8">
-                <h2 className="serif-heading text-4xl font-bold text-stone-900">Reserve Your Table</h2>
+                <h2 className="serif-heading text-3xl font-bold text-stone-900">Reserve Your Table</h2>
                 <p className="text-stone-500 text-base font-sans">Experience fine dining at Plaza Porto Milena, Ulcinj</p>
               </div>
 
@@ -97,7 +97,7 @@ export default function BookingModal() {
                 <form onSubmit={handleSubmit} className="space-y-5 animate-fade-in-up font-sans">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
-                      <label className="text-[12px] font-bold text-stone-600 uppercase tracking-wider">Full Name *</label>
+                       <label className="text-[10px] font-bold text-stone-600 uppercase tracking-wider">Full Name *</label>
                       <input type="text" required value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Jovana Ruzic" className="w-full bg-[#F5F3EF] border border-stone-200 rounded-sm px-4 py-2.5 text-base focus:outline-none focus:border-gold-500" />
                     </div>
                     <div className="space-y-1.5">
@@ -142,7 +142,7 @@ export default function BookingModal() {
             <div className="text-center py-8 space-y-6 animate-fade-in-up font-sans">
               <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto"><CheckCircle className="w-10 h-10" /></div>
               <div className="space-y-2">
-                <h3 className="serif-heading text-4xl font-bold text-stone-900">Your Table is Secured</h3>
+                <h3 className="serif-heading text-3xl font-bold text-stone-900">Your Table is Secured</h3>
                 <p className="text-stone-500 text-base">Confirmation sent to {email}. Reference: <strong className="text-gold-600">{ref}</strong></p>
               </div>
               <div className="border border-stone-200 bg-[#F5F3EF] rounded-md p-6 max-w-sm mx-auto text-left space-y-3 text-sm">

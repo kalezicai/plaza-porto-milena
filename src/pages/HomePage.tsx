@@ -35,7 +35,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Signature Selections</div>
-            <h2 className="serif-heading text-5xl sm:text-6xl text-stone-900">Guest <span className="serif-italic text-gold-500">Favorites</span></h2>
+            <h2 className="serif-heading text-4xl sm:text-6xl text-stone-900">Guest <span className="serif-italic text-gold-500">Favorites</span></h2>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">Our most celebrated dishes, hand-picked by our guests and chefs.</p>
           </div>
@@ -70,7 +70,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Client Testimonials</div>
-            <h2 className="serif-heading text-5xl sm:text-6xl text-stone-900">What Our <span className="serif-italic text-gold-500">Guests Say</span></h2>
+            <h2 className="serif-heading text-4xl sm:text-6xl text-stone-900">What Our <span className="serif-italic text-gold-500">Guests Say</span></h2>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">Rated {ratingStats.aggregate} &starf; by {ratingStats.totalReviews} verified guests on Google.</p>
           </div>

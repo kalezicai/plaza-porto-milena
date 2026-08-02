@@ -14,7 +14,7 @@ export default function BlogPostPage() {
     return (
       <main className="min-h-screen pt-28 pb-24 bg-[#FCFBF9]">
         <div className="max-w-3xl mx-auto px-6 text-center space-y-6">
-          <h1 className="serif-heading text-5xl text-stone-900">Post Not Found</h1>
+          <h1 className="serif-heading text-4xl text-stone-900">Post Not Found</h1>
           <p className="text-stone-500 font-sans">The article you are looking for does not exist.</p>
           <Link to="/blog" className="inline-flex items-center gap-2 text-gold-600 text-base font-bold uppercase tracking-wider">
             <ArrowLeft className="w-4 h-4" /> Back to Blog
@@ -56,7 +56,7 @@ export default function BlogPostPage() {
               </span>
             </div>
 
-            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900 leading-tight">
+            <h1 className="serif-heading text-3xl sm:text-5xl text-stone-900 leading-tight">
               {post.title}
             </h1>
 
@@ -65,7 +65,7 @@ export default function BlogPostPage() {
               <span>By <strong className="text-stone-700">{post.author}</strong></span>
             </div>
 
-            <p className="text-stone-500 font-sans text-lg leading-relaxed italic border-l-2 border-gold-300 pl-4">
+            <p className="text-stone-500 font-sans text-base leading-relaxed italic border-l-2 border-gold-300 pl-4">
               {post.description}
             </p>
           </div>
@@ -83,7 +83,7 @@ export default function BlogPostPage() {
           </div>
 
           <div className="mt-16 pt-10 border-t border-stone-200/60 text-center space-y-4">
-            <h3 className="serif-heading text-3xl text-stone-900">Experience the Story Firsthand</h3>
+            <h3 className="serif-heading text-2xl text-stone-900">Experience the Story Firsthand</h3>
             <p className="text-stone-500 font-sans text-base max-w-lg mx-auto">
               Book a table at Plaza Porto Milena and taste the dishes that inspired this story.
             </p>
@@ -94,7 +94,7 @@ export default function BlogPostPage() {
 
           {related.length > 0 && (
             <div className="mt-20">
-              <h3 className="serif-heading text-3xl text-stone-900 mb-8 text-center">Related Articles</h3>
+              <h3 className="serif-heading text-2xl text-stone-900 mb-8 text-center">Related Articles</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {related.map(r => (
                   <Link
@@ -107,7 +107,7 @@ export default function BlogPostPage() {
                     </div>
                     <div className="p-4 space-y-2">
                       <span className="text-[11px] uppercase tracking-wider text-gold-600 font-extrabold">{r.category}</span>
-                      <h4 className="serif-heading text-base font-bold text-stone-900 group-hover:text-gold-600 transition-colors leading-snug">{r.title}</h4>
+                      <h4 className="serif-heading text-sm font-bold text-stone-900 group-hover:text-gold-600 transition-colors leading-snug">{r.title}</h4>
                     </div>
                   </Link>
                 ))}

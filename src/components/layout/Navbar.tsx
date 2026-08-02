@@ -35,7 +35,7 @@ export default function Navbar() {
     }`}>
       <div className="max-w-7xl mx-auto px-6 sm:px-8 flex items-center justify-between">
         <Link to="/" className="group text-left flex flex-col">
-          <span className="serif-heading text-xl sm:text-3xl font-semibold tracking-wide text-stone-900 group-hover:text-gold-500 transition-colors duration-300">
+          <span className="serif-heading text-lg sm:text-2xl font-semibold tracking-wide text-stone-900 group-hover:text-gold-500 transition-colors duration-300">
             PLAZA PORTO MILENA
           </span>
           <span className="text-[11px] uppercase tracking-[0.25em] text-gold-500 font-medium font-sans">

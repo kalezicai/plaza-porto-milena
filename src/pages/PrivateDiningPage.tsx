@@ -47,7 +47,7 @@ export default function PrivateDiningPage() {
         <div className="max-w-7xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Exclusive Ambiance</div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">Private Dining &amp; <span className="serif-italic text-gold-500">Special Events</span></h1>
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">Private Dining &amp; <span className="serif-italic text-gold-500">Special Events</span></h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">From corporate dinners to intimate proposals, we design tailored gastronomic experiences for your special occasion in Ulcinj.</p>
           </div>
@@ -96,7 +96,7 @@ export default function PrivateDiningPage() {
           </div>
 
           <div className="space-y-6 mb-16">
-            <h2 className="serif-heading text-4xl text-center text-stone-900">Event <span className="serif-italic text-gold-500">Packages</span></h2>
+            <h2 className="serif-heading text-3xl text-center text-stone-900">Event <span className="serif-italic text-gold-500">Packages</span></h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {experiences.map((exp, idx) => (
                 <div key={idx} className="bg-[#FCFBF9] p-6 sm:p-8 rounded-lg border border-stone-200/60 shadow-sm space-y-4">
@@ -116,7 +116,7 @@ export default function PrivateDiningPage() {
           <div className="bg-stone-900 rounded-lg p-8 sm:p-12 text-center relative overflow-hidden">
             <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#C5A880_1px,transparent_1px)] [background-size:16px_16px]"></div>
             <div className="relative z-10 space-y-6 max-w-2xl mx-auto">
-              <h2 className="serif-heading text-4xl sm:text-5xl font-bold text-gold-400">Ready to Plan Your Event?</h2>
+              <h2 className="serif-heading text-3xl sm:text-5xl font-bold text-gold-400">Ready to Plan Your Event?</h2>
               <p className="text-stone-300 font-sans text-base leading-relaxed">No venue hire fee. Menu pricing from &euro;50+ per guest. Custom wine pairing packages available.</p>
               <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
                 <button onClick={openBooking} className="bg-gold-500 hover:bg-gold-600 text-white px-8 py-4 rounded-sm text-sm font-bold tracking-[0.15em] uppercase transition-all duration-500 cursor-pointer flex items-center justify-center gap-2">

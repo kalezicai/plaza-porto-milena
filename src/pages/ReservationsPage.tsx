@@ -78,7 +78,7 @@ export default function ReservationsPage() {
         <div className="max-w-6xl mx-auto px-6 sm:px-8">
           <div className="text-center space-y-4 max-w-2xl mx-auto mb-16">
             <div className="text-gold-500 font-bold uppercase tracking-[0.25em] text-sm font-sans">Securing Your Experience</div>
-            <h1 className="serif-heading text-5xl sm:text-6xl text-stone-900">Table <span className="serif-italic text-gold-500">Reservations</span></h1>
+            <h1 className="serif-heading text-4xl sm:text-6xl text-stone-900">Table <span className="serif-italic text-gold-500">Reservations</span></h1>
             <div className="w-12 h-[2px] bg-gold-400 mx-auto mt-4"></div>
             <p className="text-stone-500 font-sans text-base sm:text-lg">Reserve your table overlooking the majestic Porto Milena channel in Ulcinj.</p>
           </div>
@@ -87,7 +87,7 @@ export default function ReservationsPage() {
             <div className="lg:col-span-4 bg-stone-900 p-8 sm:p-10 text-white flex flex-col justify-between space-y-8 relative">
               <div className="absolute inset-0 z-0 opacity-10 bg-[radial-gradient(#C5A880_1px,transparent_1px)] [background-size:16px_16px]"></div>
               <div className="space-y-8 relative z-10">
-                <div className="space-y-2"><h3 className="serif-heading text-3xl font-bold text-gold-400">Plaza Porto Milena</h3><p className="text-stone-400 text-sm font-sans uppercase tracking-widest">Ulcinj, Montenegro</p></div>
+                 <div className="space-y-2"><h3 className="serif-heading text-2xl font-bold text-gold-400">Plaza Porto Milena</h3><p className="text-stone-400 text-sm font-sans uppercase tracking-widest">Ulcinj, Montenegro</p></div>
                 <div className="space-y-6 font-sans">
                   {[
                     { n: 1, label: 'Parameters', desc: 'Date, time & party size' },
@@ -96,7 +96,7 @@ export default function ReservationsPage() {
                   ].map(s => (
                     <div key={s.n} className="flex items-center gap-4">
                       <div className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold transition-all duration-300 ${step === s.n ? 'bg-gold-500 text-white shadow-lg' : step > s.n ? 'bg-emerald-600 text-white' : 'bg-stone-800 text-stone-400'}`}>{s.n}</div>
-                      <div><h4 className={`text-sm font-bold uppercase tracking-wider ${step === s.n ? 'text-white' : 'text-stone-400'}`}>{s.label}</h4><p className="text-[12px] text-stone-500">{s.desc}</p></div>
+                       <div><h4 className={`text-sm font-bold uppercase tracking-wider ${step === s.n ? 'text-white' : 'text-stone-400'}`}>{s.label}</h4><p className="text-[10px] text-stone-500">{s.desc}</p></div>
                     </div>
                   ))}
                 </div>
@@ -110,7 +110,7 @@ export default function ReservationsPage() {
             <div className="lg:col-span-8 p-8 sm:p-10 flex flex-col justify-between">
               {step === 1 && (
                 <div className="space-y-6 animate-fade-in-up">
-                  <div className="space-y-2"><h3 className="serif-heading text-3xl font-bold text-stone-900">Select Date &amp; Party Size</h3><p className="text-stone-500 text-sm font-sans">Let us find the perfect setting for your dining party.</p></div>
+                   <div className="space-y-2"><h3 className="serif-heading text-2xl font-bold text-stone-900">Select Date &amp; Party Size</h3><p className="text-stone-500 text-sm font-sans">Let us find the perfect setting for your dining party.</p></div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 font-sans">
                     <div className="space-y-2">
                       <label className="text-sm font-bold text-stone-700 uppercase tracking-wider flex items-center gap-2"><CalendarIcon className="w-4 h-4 text-gold-500" /> Date</label>
@@ -137,7 +137,7 @@ export default function ReservationsPage() {
 
               {step === 2 && (
                 <div className="space-y-6 animate-fade-in-up">
-                  <div className="space-y-2"><h3 className="serif-heading text-3xl font-bold text-stone-900">Choose Table Ambiance</h3><p className="text-stone-500 text-sm font-sans">Select a dining space and pick your table from our interactive grid.</p></div>
+                   <div className="space-y-2"><h3 className="serif-heading text-2xl font-bold text-stone-900">Choose Table Ambiance</h3><p className="text-stone-500 text-sm font-sans">Select a dining space and pick your table from our interactive grid.</p></div>
                   <div className="grid grid-cols-3 gap-3 font-sans">
                     {[
                       { id: 'terrace' as const, icon: Map, label: 'Grand Terrace', desc: 'Channel views' },
@@ -175,7 +175,7 @@ export default function ReservationsPage() {
 
               {step === 3 && (
                 <form onSubmit={handleSubmit} className="space-y-6 animate-fade-in-up">
-                  <div className="space-y-2"><h3 className="serif-heading text-3xl font-bold text-stone-900">Guest Contact &amp; Details</h3><p className="text-stone-500 text-sm font-sans">Configure optional luxury enhancements.</p></div>
+                   <div className="space-y-2"><h3 className="serif-heading text-2xl font-bold text-stone-900">Guest Contact &amp; Details</h3><p className="text-stone-500 text-sm font-sans">Configure optional luxury enhancements.</p></div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 font-sans">
                     <div className="space-y-1.5"><label className="text-[12px] font-bold text-stone-600 uppercase tracking-wider">Name *</label><input type="text" required value={fullName} onChange={(e) => setFullName(e.target.value)} placeholder="e.g. Jovana Ruzic" className="w-full bg-[#F5F3EF] border border-stone-200 rounded-sm px-4 py-2.5 text-base focus:outline-none focus:border-gold-500" /></div>
                     <div className="space-y-1.5"><label className="text-[12px] font-bold text-stone-600 uppercase tracking-wider">Email *</label><input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="jovana@example.com" className="w-full bg-[#F5F3EF] border border-stone-200 rounded-sm px-4 py-2.5 text-base focus:outline-none focus:border-gold-500" /></div>
@@ -206,7 +206,7 @@ export default function ReservationsPage() {
               {step === 4 && (
                 <div className="space-y-6 text-center py-6 animate-fade-in-up font-sans">
                   <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto"><CheckCircle2 className="w-10 h-10" /></div>
-                  <div className="space-y-2">                <h3 className="serif-heading text-4xl font-bold text-stone-900">Your Table is Secured</h3><p className="text-stone-500 text-base">Confirmation sent to {email}.</p></div>
+                  <div className="space-y-2">                <h3 className="serif-heading text-3xl font-bold text-stone-900">Your Table is Secured</h3><p className="text-stone-500 text-base">Confirmation sent to {email}.</p></div>
                   <div className="border border-stone-200 bg-[#F5F3EF] rounded-md p-6 max-w-md mx-auto text-left space-y-4 shadow-md relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-20 h-20 bg-gold-200/20 rounded-full blur-xl"></div>
                     <div className="flex justify-between items-center border-b border-stone-300 pb-3">
@@ -214,11 +214,11 @@ export default function ReservationsPage() {
                       <span className="text-sm font-bold text-gold-700 bg-gold-100 px-2 py-0.5 rounded-sm">{bookingRef}</span>
                     </div>
                     <div className="grid grid-cols-2 gap-4 text-xs">
-                      <div><span className="text-stone-400 uppercase tracking-wider text-[11px] block">Name</span><span className="text-stone-800 font-bold block">{fullName}</span></div>
-                      <div><span className="text-stone-400 uppercase tracking-wider text-[11px] block">Table</span><span className="text-stone-800 font-bold block">Table {selectedTable}</span></div>
-                      <div><span className="text-stone-400 uppercase tracking-wider text-[11px] block">Date</span><span className="text-stone-800 font-bold block">{date} at {time}</span></div>
-                      <div><span className="text-stone-400 uppercase tracking-wider text-[11px] block">Guests</span><span className="text-stone-800 font-bold block">{guests}</span></div>
-                      {isVipPackage && <div className="col-span-2 bg-gold-50 p-2 rounded-sm text-[12px] text-gold-700 font-semibold flex items-center gap-1"><Sparkles className="w-3.5 h-3.5 fill-gold-500" />Sommelier &amp; Champagne arranged.</div>}
+                                             <div><span className="text-stone-400 uppercase tracking-wider text-[9px] block">Name</span><span className="text-stone-800 font-bold block">{fullName}</span></div>
+                                             <div><span className="text-stone-400 uppercase tracking-wider text-[9px] block">Table</span><span className="text-stone-800 font-bold block">Table {selectedTable}</span></div>
+                                             <div><span className="text-stone-400 uppercase tracking-wider text-[9px] block">Date</span><span className="text-stone-800 font-bold block">{date} at {time}</span></div>
+                                             <div><span className="text-stone-400 uppercase tracking-wider text-[9px] block">Guests</span><span className="text-stone-800 font-bold block">{guests}</span></div>
+                       {isVipPackage && <div className="col-span-2 bg-gold-50 p-2 rounded-sm text-[10px] text-gold-700 font-semibold flex items-center gap-1"><Sparkles className="w-3.5 h-3.5 fill-gold-500" />Sommelier &amp; Champagne arranged.</div>}
                     </div>
                   </div>
                   <div className="flex flex-col sm:flex-row justify-center gap-3 pt-6">
