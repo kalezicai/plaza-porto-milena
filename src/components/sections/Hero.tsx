@@ -8,7 +8,7 @@ interface HeroProps {
 
 export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-16 overflow-hidden bg-[#FCFBF9]">
+    <section className="relative min-h-screen flex items-center justify-center pt-24 pb-20 overflow-hidden bg-[#FCFBF9]">
       <div className="absolute inset-0 z-0">
         <div className="w-full h-full animate-scale-up opacity-[0.92] brightness-[0.98]">
           <OptimizedImage src="/gallery/portomilena.restaurant_1722436397_3424367158169501963_3740342874.jpg" alt="Plaza Porto Milena Premium Terrace Dining" className="w-full h-full object-cover object-center" />
@@ -20,7 +20,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
 
       <div className="relative z-20 max-w-7xl mx-auto px-6 sm:px-8 py-12 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          <div className="lg:col-span-7 space-y-7 animate-fade-in-up">
+          <div className="lg:col-span-7 space-y-9 animate-fade-in-up">
             <div className="inline-flex items-center gap-3 bg-gold-50 border border-gold-200/50 px-4 py-2 rounded-full">
               <span className="w-1.5 h-1.5 rounded-full bg-gold-500 animate-ping"></span>
               <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-700 font-sans">
@@ -40,7 +40,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
               served in an atmosphere of timeless coastal elegance.
             </p>
 
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
               <button
                 onClick={onBookTable}
                 className="group flex items-center justify-center gap-3 bg-stone-900 hover:bg-gold-500 text-[#FCFBF9] hover:text-white px-8 py-4 rounded-sm text-sm font-bold tracking-[0.15em] uppercase transition-all duration-500 hover:shadow-[0_12px_30px_rgba(197,168,128,0.3)] cursor-pointer"
@@ -57,9 +57,9 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
               </button>
             </div>
 
-            <div className="grid grid-cols-3 gap-4 pt-6 border-t border-stone-200/60">
+            <div className="grid grid-cols-3 gap-6 pt-8 border-t border-stone-200/60">
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
+                <div className="p-2.5 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
                   <Star className="w-4 h-4 fill-gold-500 stroke-gold-500" />
                 </div>
                 <div>
@@ -69,7 +69,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
               </div>
 
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
+                <div className="p-2.5 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
                   <Clock className="w-4 h-4" />
                 </div>
                 <div>
@@ -79,7 +79,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
               </div>
 
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
+                <div className="p-2.5 rounded-full bg-gold-50 border border-gold-100 text-gold-600">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
@@ -91,7 +91,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
           </div>
 
           <div className="lg:col-span-5 hidden lg:block animate-fade-in-down">
-            <div className="bg-white/90 backdrop-blur-md p-5 rounded-lg shadow-[0_20px_50px_rgba(197,168,128,0.1)] border border-stone-200/50 space-y-5 relative overflow-hidden group">
+            <div className="bg-white/90 backdrop-blur-md p-6 rounded-lg shadow-[0_20px_50px_rgba(197,168,128,0.1)] border border-stone-200/50 space-y-6 relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-32 h-32 bg-gold-100/40 rounded-full blur-3xl group-hover:bg-gold-200/30 transition-colors duration-500"></div>
               
               <div className="aspect-[4/3] rounded-md overflow-hidden relative">
@@ -105,7 +105,7 @@ export default function Hero({ onExploreMenu, onBookTable }: HeroProps) {
                 </span>
               </div>
 
-              <div className="space-y-2">
+              <div className="space-y-3">
                 <h3 className="serif-heading text-lg text-stone-950 font-bold">Spaghetti alla Puttanesca</h3>
                 <p className="text-xs text-stone-500 leading-relaxed font-sans">
                   Cherry tomatoes, capers, fresh basil, and anchovy fillet.
